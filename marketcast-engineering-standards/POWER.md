@@ -2,7 +2,7 @@
 name: "marketcast-engineering-standards"
 displayName: "MarketCast Engineering Standards"
 description: "Organization-wide engineering guardrails and steering for MarketCast developers. Covers clean code practices, security, AWS infrastructure, CI/CD pipelines, and git workflow standards."
-keywords: ["marketcast", "engineering-standards", "guardrails", "steering", "coding-standards"]
+keywords: ["marketcast", "engineering-standards", "guardrails", "steering", "coding-standards", "develop", "plan", "fix", "analyze", "bugfix", "issue", "feature", "implement", "refactor", "debug", "build", "deploy", "test", "review", "jira", "task"]
 author: "MarketCast Engineering"
 ---
 
